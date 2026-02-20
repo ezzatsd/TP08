@@ -1,0 +1,11 @@
+wordpressUsername: admin
+wordpressPassword: Admin123!
+wordpressBlogName: "TP8 Helm WordPress"
+service:
+  type: NodePort
+mariadb:
+  primary:
+    persistence:
+      size: 4Gi
+persistence:
+  size: 6Gi
